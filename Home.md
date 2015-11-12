@@ -1,1 +1,1 @@
-Welcome to the khows wiki!
+All knowhows in the world :)
