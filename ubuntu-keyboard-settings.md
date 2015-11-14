@@ -1,18 +1,18 @@
-1. install **dconf-tools**
-  ```
-sudo apt-get install dconf-tools
+## Ubuntu 14.04에서 `CapsLock`키 대신 `Ctrl`키 사용하기
+
+Ubuntu 14.04에서는 XKB를 사용한다.
+
+XKB는 **ctrl:nocaps** 옵션을 지원하며 `/etc/default/keyboard`에서 지정할 수 있다.
+
+```
+XKBOPTIONS="ctrl:nocaps"
 ```
 
-2. start **dconf Editor**
-
-3. naviaget to **org >> gnome >> desktop >> input-sources**
-
-4. edit **xkb-options** like `['ctrl:nocaps']`
-
-How to permanently switch Caps Lock and Esc
-http://askubuntu.com/questions/363346/how-to-permanently-switch-caps-lock-and-esc
-
 ref.
+- persistent xkb settings
+  http://ubuntuforums.org/showthread.php?t=2010897
+- How to permanently switch Caps Lock and Esc
+  http://askubuntu.com/questions/363346/how-to-permanently-switch-caps-lock-and-esc
 - MovingTheCtrlKey - EmacsWiki
   http://www.emacswiki.org/emacs/MovingTheCtrlKey
 - Ubuntu XKB를 이용한 keyboard map 확장
