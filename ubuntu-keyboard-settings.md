@@ -1,10 +1,18 @@
-xkb에서 Caps Lock 키를 Ctrl 키로 맵핑
-
-```
-setxkbmap -option ctrl:swapcaps     # Swap Left Control and Caps Lock
-setxkbmap -option ctrl:nocaps       # Make Caps Lock a Control key
+1. install **dconf-tools**
+  ```
+sudo apt-get install dconf-tools
 ```
 
+2. start **dconf Editor**
+
+3. naviaget to **org >> gnome >> desktop >> input-sources**
+
+4. edit **xkb-options** like `['ctrl:nocaps']`
+
+How to permanently switch Caps Lock and Esc
+http://askubuntu.com/questions/363346/how-to-permanently-switch-caps-lock-and-esc
+
+ref.
 - MovingTheCtrlKey - EmacsWiki
   http://www.emacswiki.org/emacs/MovingTheCtrlKey
 - Ubuntu XKB를 이용한 keyboard map 확장
