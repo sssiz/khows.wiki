@@ -1,12 +1,19 @@
-## Ubuntu 14.04에서 `CapsLock`키 대신 `Ctrl`키 사용하기
+### `CapsLock`키 대신 `Ctrl`키 사용하기
 
-Ubuntu 14.04에서는 XKB를 사용한다.
-
-XKB는 **ctrl:nocaps** 옵션을 지원하며 `/etc/default/keyboard`에서 지정할 수 있다.
+Ubuntu 14.04에서 기본으로 사용하는 XKB에서
+**ctrl:nocaps** 옵션을 지원하며
+`/etc/default/keyboard`에서 지정할 수 있다.
 
 ```
 XKBOPTIONS="ctrl:nocaps"
 ```
+
+
+### 한영키 사용하기
+
+...
+
+
 
 ref.
 - persistent xkb settings
